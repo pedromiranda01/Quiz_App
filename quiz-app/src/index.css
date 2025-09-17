@@ -4,6 +4,6 @@
 }
 body{
   height: 100vh;
-  background-image: linear-gradient(blue, #19006C);
+  background-image: linear-gradient(rgb(68, 161, 25), #006c05);
   font-family: 'georgia';
 }
